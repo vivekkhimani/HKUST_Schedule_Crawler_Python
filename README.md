@@ -1,4 +1,4 @@
-# HKUST_Schedule_Crawler_Python
+# hkust-schedule-crawler
 
 ## Purpose of the Project:
 - General/JustForFun/Personal
